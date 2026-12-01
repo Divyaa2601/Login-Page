@@ -1,0 +1,7 @@
+{
+    "name": "divya/login-page",
+    "description": "Signup Login Profile Application",
+    "require": {
+        "mongodb/mongodb": "^1.21"
+    }
+}

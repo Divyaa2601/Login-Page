@@ -1,0 +1,852 @@
+/* =========================================
+   AUTH APP
+   DARK CINEMATIC THEME
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY
+   ========================================= */
+
+body {
+    min-height: 100vh;
+    margin: 0;
+
+    background:
+        radial-gradient(
+            circle at 0% 20%,
+            rgba(100, 55, 210, 0.35),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 100% 80%,
+            rgba(25, 85, 190, 0.30),
+            transparent 38%
+        ),
+        linear-gradient(
+            135deg,
+            #151936 0%,
+            #10162d 50%,
+            #0b1830 100%
+        );
+
+    color: #ffffff;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+}
+
+
+/* =========================================
+   PAGE LAYOUT
+   ========================================= */
+
+.auth-page {
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px 15px;
+}
+
+
+/* =========================================
+   CARD
+   ========================================= */
+
+.card {
+    width: 100%;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(39, 52, 84, 0.97),
+            rgba(25, 36, 63, 0.97)
+        ) !important;
+
+    border: 1px solid rgba(
+        115,
+        135,
+        180,
+        0.40
+    ) !important;
+
+    border-radius: 18px !important;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.45),
+        0 0 30px rgba(80, 70, 180, 0.12) !important;
+
+    overflow: hidden;
+
+    animation: cardAppear 0.35s ease;
+}
+
+
+/* =========================================
+   CARD BODY
+   ========================================= */
+
+.card-body {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   HEADINGS
+   ========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #ffffff;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   SUBTITLE
+   ========================================= */
+
+.page-subtitle {
+    color: #aeb9d0;
+
+    font-size: 0.95rem;
+}
+
+
+/* =========================================
+   LABELS
+   ========================================= */
+
+.form-label,
+label {
+    color: #e8ebf3;
+
+    font-weight: 500;
+
+    margin-bottom: 7px;
+}
+
+
+/* =========================================
+   INPUT GROUP
+   ========================================= */
+
+.input-group .form-control {
+    border-radius: 10px 0 0 10px !important;
+}
+
+
+/* =========================================
+   INPUTS
+   ========================================= */
+
+.form-control {
+    min-height: 48px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #34415f,
+            #2d3953
+        ) !important;
+
+    color: #ffffff !important;
+
+    border: 1px solid #596985 !important;
+
+    border-radius: 10px;
+
+    padding: 11px 14px;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.form-control::placeholder {
+    color: #aeb7c9;
+}
+
+
+.form-control:focus {
+    background:
+        linear-gradient(
+            135deg,
+            #3a4868,
+            #33415f
+        ) !important;
+
+    color: #ffffff !important;
+
+    border-color: #796cff !important;
+
+    box-shadow:
+        0 0 0 3px rgba(
+            121,
+            108,
+            255,
+            0.14
+        ) !important;
+
+    outline: none;
+}
+
+
+.form-control[readonly] {
+    background:
+        linear-gradient(
+            135deg,
+            #2d3953,
+            #28344d
+        ) !important;
+
+    color: #c4ccda !important;
+
+    border-color: #4d5b76 !important;
+}
+
+
+/* =========================================
+   PASSWORD INPUT WRAPPER
+   ========================================= */
+
+.password-input-wrapper {
+    position: relative !important;
+
+    width: 100% !important;
+
+    display: block !important;
+}
+
+
+/* Password input inside wrapper */
+
+.password-input-wrapper .form-control {
+    width: 100% !important;
+
+    padding-right: 80px !important;
+}
+
+
+/* =========================================
+   SHOW / HIDE PASSWORD BUTTON
+   ========================================= */
+
+.password-input-wrapper .password-toggle {
+    position: absolute !important;
+
+    top: 50% !important;
+
+    right: 10px !important;
+
+    transform: translateY(-50%) !important;
+
+    width: auto !important;
+
+    height: auto !important;
+
+    min-height: 0 !important;
+
+    margin: 0 !important;
+
+    padding: 6px 10px !important;
+
+    border: none !important;
+
+    border-radius: 6px !important;
+
+    background: transparent !important;
+
+    color: #ffffff !important;
+
+    font-size: 14px !important;
+
+    font-weight: 500 !important;
+
+    line-height: 1.2 !important;
+
+    cursor: pointer;
+
+    z-index: 10 !important;
+}
+
+
+.password-input-wrapper .password-toggle:hover {
+    color: #ffffff !important;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.08
+    ) !important;
+}
+
+
+/* =========================================
+   DATE ICON
+   ========================================= */
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+
+    opacity: 0.8;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   PRIMARY BUTTON
+   ========================================= */
+
+.btn-primary {
+    min-height: 48px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #796bff,
+            #5847d7
+        ) !important;
+
+    border: none !important;
+
+    border-radius: 10px;
+
+    color: #ffffff !important;
+
+    font-weight: 600;
+
+    box-shadow:
+        0 7px 20px rgba(
+            88,
+            71,
+            215,
+            0.28
+        );
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+.btn-primary:hover {
+    background:
+        linear-gradient(
+            135deg,
+            #887bff,
+            #6655e5
+        ) !important;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 9px 24px rgba(
+            88,
+            71,
+            215,
+            0.38
+        );
+}
+
+
+.btn-primary:disabled {
+    opacity: 0.7;
+
+    transform: none;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   LOGOUT
+   ========================================= */
+
+.btn-danger {
+    min-height: 48px;
+
+    background:
+        rgba(
+            30,
+            35,
+            55,
+            0.40
+        ) !important;
+
+    border: 1px solid #e05261 !important;
+
+    border-radius: 10px;
+
+    color: #ff7885 !important;
+
+    font-weight: 600;
+
+    transition: all 0.2s ease;
+}
+
+
+.btn-danger:hover {
+    background: #d94b5b !important;
+
+    color: #ffffff !important;
+}
+
+
+/* =========================================
+   LINKS
+   ========================================= */
+
+a {
+    color: #a296ff;
+
+    text-decoration: none;
+
+    font-weight: 500;
+}
+
+
+a:hover {
+    color: #c0b8ff;
+
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   NORMAL TEXT
+   ========================================= */
+
+p {
+    color: #b8c1d2;
+}
+
+
+/* =========================================
+   MESSAGE BOX
+   ========================================= */
+
+.message {
+    min-height: 0;
+
+    margin-bottom: 15px;
+}
+
+
+.alert {
+    border-radius: 9px;
+
+    border: none;
+
+    margin-bottom: 0;
+}
+
+
+.alert-success {
+    background: #1d4037;
+
+    color: #8ce0c0;
+
+    border: 1px solid #347360;
+}
+
+
+.alert-danger {
+    background: #42252d;
+
+    color: #ff9faa;
+
+    border: 1px solid #75414d;
+}
+
+
+/* =========================================
+   PROFILE
+   ========================================= */
+
+.profile-card {
+    max-width: 680px;
+}
+
+
+/* =========================================
+   PASSWORD CREATION UI
+   ========================================= */
+
+.password-helper-box {
+    margin-top: 10px;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    background: #1c2140;
+
+    border: 1px solid #3b4270;
+
+    animation:
+        passwordBoxFade
+        0.2s
+        ease-in-out;
+}
+
+
+/* Password helper title */
+
+.password-helper-title {
+    margin-bottom: 12px;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   PASSWORD OPTION BUTTONS
+   ========================================= */
+
+.password-option-btn {
+    width: 100%;
+
+    padding: 10px 12px;
+
+    margin-top: 8px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6d4aff,
+            #8b5cf6
+        );
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.password-option-btn:hover {
+    transform: translateY(-1px);
+
+    opacity: 0.95;
+}
+
+
+/* Secondary option */
+
+.password-option-btn.secondary {
+    background: transparent;
+
+    border: 1px solid #596080;
+
+    color: #d9dcf5;
+}
+
+
+.password-option-btn.secondary:hover {
+    background: #282e50;
+}
+
+
+/* =========================================
+   SUGGESTED PASSWORD
+   ========================================= */
+
+.suggested-password {
+    margin: 10px 0;
+
+    padding: 12px;
+
+    border-radius: 7px;
+
+    background: #292f50;
+
+    border: 1px solid #4a5278;
+
+    color: #ffffff;
+
+    font-family: monospace;
+
+    font-size: 15px;
+
+    text-align: center;
+
+    word-break: break-all;
+}
+
+
+/* =========================================
+   PASSWORD REQUIREMENTS
+   ========================================= */
+
+.password-requirements {
+    margin-top: 10px;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    background: #191e39;
+
+    border: 1px solid #3b4270;
+}
+
+
+.requirements-title {
+    margin-bottom: 10px;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* Individual requirement */
+
+.requirement {
+    margin: 7px 0;
+
+    font-size: 13px;
+
+    color: #b9bfdc;
+
+    transition: 0.2s ease;
+}
+
+
+/* Requirement icon */
+
+.requirement-icon {
+    display: inline-block;
+
+    width: 20px;
+
+    font-weight: bold;
+}
+
+
+/* Invalid requirement */
+
+.requirement.invalid {
+    color: #b9bfdc;
+}
+
+
+.requirement.invalid .requirement-icon {
+    color: #ff6b81;
+}
+
+
+/* Valid requirement */
+
+.requirement.valid {
+    color: #69e6a1;
+}
+
+
+.requirement.valid .requirement-icon {
+    color: #69e6a1;
+}
+
+
+/* =========================================
+   STRONG PASSWORD MESSAGE
+   ========================================= */
+
+.strong-password-message {
+    margin-top: 12px;
+
+    padding: 9px;
+
+    border-radius: 7px;
+
+    background:
+        rgba(
+            60,
+            200,
+            130,
+            0.12
+        );
+
+    border:
+        1px solid
+        rgba(
+            60,
+            200,
+            130,
+            0.35
+        );
+
+    color: #69e6a1;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   PASSWORD BACK BUTTON
+   ========================================= */
+
+.password-back-btn {
+    width: 100%;
+
+    margin-top: 10px;
+
+    padding: 8px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #aeb5d6;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+
+.password-back-btn:hover {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   ANIMATIONS
+   ========================================= */
+
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes passwordBoxFade {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 576px) {
+
+    .auth-page {
+        padding: 20px 12px;
+    }
+
+
+    .card {
+        border-radius: 14px !important;
+    }
+
+
+    .card-body {
+        padding: 24px !important;
+    }
+
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+
+    .form-control {
+        min-height: 46px;
+    }
+
+
+    .btn-primary,
+    .btn-danger {
+        min-height: 46px;
+    }
+
+
+    .password-helper-box,
+    .password-requirements {
+        padding: 13px;
+    }
+
+
+    .password-option-btn {
+        font-size: 13px;
+    }
+
+
+    .requirement {
+        font-size: 12px;
+    }
+
+
+    .password-input-wrapper .password-toggle {
+        right: 8px !important;
+
+        padding: 5px 8px !important;
+
+        font-size: 13px !important;
+    }
+}

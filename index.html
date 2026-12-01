@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Create Account</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+<div class="auth-page">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-6 col-lg-5">
+
+                <div class="card">
+
+                    <div class="card-body p-4 p-md-5">
+
+                        <!-- Page Title -->
+
+                        <h2 class="text-center mb-2">
+                            Create Account
+                        </h2>
+
+                        <p class="text-center page-subtitle mb-4">
+                            Register to get started
+                        </p>
+
+
+                        <!-- Message -->
+
+                        <div
+                            id="message"
+                            class="message"
+                        ></div>
+
+
+                        <!-- Registration Form -->
+
+                        <form id="registerForm">
+
+
+                            <!-- Name -->
+
+                            <div class="mb-3">
+
+                                <label
+                                    for="name"
+                                    class="form-label"
+                                >
+                                    Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="name"
+                                    class="form-control"
+                                    placeholder="Enter your name"
+                                    maxlength="100"
+                                >
+
+                            </div>
+
+
+                            <!-- Email -->
+
+                            <div class="mb-3">
+
+                                <label
+                                    for="email"
+                                    class="form-label"
+                                >
+                                    Email
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    class="form-control"
+                                    placeholder="Enter your email"
+                                    maxlength="150"
+                                >
+
+                            </div>
+
+
+                            <!-- Password -->
+
+                            <div class="mb-3">
+
+                                <label
+                                    for="password"
+                                    class="form-label"
+                                >
+                                    Password
+                                </label>
+
+
+                                <!-- Password Input -->
+
+                                <div class="password-input-wrapper">
+
+                                    <input
+                                        type="password"
+                                        class="form-control"
+                                        id="password"
+                                        placeholder="Enter your password"
+                                        autocomplete="new-password"
+                                    >
+
+                                    <button
+                                        type="button"
+                                        class="password-toggle"
+                                        id="togglePassword"
+                                    >
+                                        Show
+                                    </button>
+
+                                </div>
+
+
+                                <!-- Password Creation Choice -->
+
+                                <div
+                                    id="passwordChoice"
+                                    class="password-helper-box d-none"
+                                >
+
+                                    <p class="password-helper-title">
+                                        🔐 How would you like to create your password?
+                                    </p>
+
+
+                                    <button
+                                        type="button"
+                                        class="password-option-btn"
+                                        id="suggestedPasswordBtn"
+                                    >
+                                        Suggested Password
+                                    </button>
+
+
+                                    <button
+                                        type="button"
+                                        class="password-option-btn secondary"
+                                        id="ownPasswordBtn"
+                                    >
+                                        Create My Own Password
+                                    </button>
+
+                                </div>
+
+
+                                <!-- Suggested Password -->
+
+                                <div
+                                    id="suggestedPasswordBox"
+                                    class="password-helper-box d-none"
+                                >
+
+                                    <p class="password-helper-title">
+                                        🔐 Suggested Password
+                                    </p>
+
+
+                                    <div class="suggested-password">
+
+                                        <span
+                                            id="suggestedPassword"
+                                        ></span>
+
+                                    </div>
+
+
+                                    <button
+                                        type="button"
+                                        class="password-option-btn"
+                                        id="useSuggestedPasswordBtn"
+                                    >
+                                        Use This Password
+                                    </button>
+
+
+                                    <button
+                                        type="button"
+                                        class="password-option-btn secondary"
+                                        id="backToPasswordChoiceBtn"
+                                    >
+                                        Back
+                                    </button>
+
+                                </div>
+
+
+                                <!-- Password Requirements -->
+
+                                <div
+                                    id="passwordRequirements"
+                                    class="password-requirements d-none"
+                                >
+
+                                    <p class="requirements-title">
+                                        Password requirements
+                                    </p>
+
+
+                                    <div
+                                        id="lengthRequirement"
+                                        class="requirement invalid"
+                                    >
+
+                                        <span class="requirement-icon">
+                                            ✗
+                                        </span>
+
+                                        At least 8 characters
+
+                                    </div>
+
+
+                                    <div
+                                        id="uppercaseRequirement"
+                                        class="requirement invalid"
+                                    >
+
+                                        <span class="requirement-icon">
+                                            ✗
+                                        </span>
+
+                                        One uppercase letter (A-Z)
+
+                                    </div>
+
+
+                                    <div
+                                        id="lowercaseRequirement"
+                                        class="requirement invalid"
+                                    >
+
+                                        <span class="requirement-icon">
+                                            ✗
+                                        </span>
+
+                                        One lowercase letter (a-z)
+
+                                    </div>
+
+
+                                    <div
+                                        id="numberRequirement"
+                                        class="requirement invalid"
+                                    >
+
+                                        <span class="requirement-icon">
+                                            ✗
+                                        </span>
+
+                                        One number (0-9)
+
+                                    </div>
+
+
+                                    <div
+                                        id="specialRequirement"
+                                        class="requirement invalid"
+                                    >
+
+                                        <span class="requirement-icon">
+                                            ✗
+                                        </span>
+
+                                        One special character (@, #, $, %, etc.)
+
+                                    </div>
+
+
+                                    <div
+                                        id="strongPasswordMessage"
+                                        class="strong-password-message d-none"
+                                    >
+                                        ✓ Strong password
+                                    </div>
+
+
+                                    <button
+                                        type="button"
+                                        id="backToChoiceFromOwnBtn"
+                                        class="password-back-btn"
+                                    >
+                                        Back
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- Register Button -->
+
+                            <button
+                                type="button"
+                                id="registerBtn"
+                                class="btn btn-primary w-100"
+                            >
+                                Register
+                            </button>
+
+
+                        </form>
+
+
+                        <!-- Login Link -->
+
+                        <p class="text-center mt-4 mb-0">
+
+                            Already have an account?
+
+                            <a href="login.html">
+                                Login
+                            </a>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- jQuery -->
+
+<script
+    src="https://code.jquery.com/jquery-3.7.1.min.js"
+></script>
+
+
+<!-- Registration JavaScript -->
+
+<script src="js/register.js"></script>
+
+
+</body>
+
+</html>
