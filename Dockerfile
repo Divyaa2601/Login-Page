@@ -5,7 +5,7 @@ RUN apt-get update && apt-get install -y \
     $PHPIZE_DEPS \
     libssl-dev \
     && docker-php-ext-install pdo_mysql \
-    && pecl install mongodb redis \
+    && pecl install mongodb-1.21.4 redis \
     && docker-php-ext-enable mongodb redis \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
