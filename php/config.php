@@ -10,6 +10,10 @@ if (!defined('DB_HOST')) {
     define('DB_HOST', getenv('DB_HOST') ?: '127.0.0.1');
 }
 
+if (!defined('DB_PORT')) {
+    define('DB_PORT', (int)(getenv('DB_PORT') ?: 3306));
+}
+
 if (!defined('DB_NAME')) {
     define('DB_NAME', getenv('DB_NAME') ?: 'signup_login_profile');
 }

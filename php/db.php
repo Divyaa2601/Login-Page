@@ -6,7 +6,7 @@ function getMySQLConnection()
 {
     try {
         $pdo = new PDO(
-            "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=utf8mb4",
+            "mysql:host=" . DB_HOST . ";port=" . DB_PORT . ";dbname=" . DB_NAME . ";charset=utf8mb4",
             DB_USER,
             DB_PASSWORD,
             [
@@ -19,13 +19,16 @@ function getMySQLConnection()
         return $pdo;
 
     } catch (PDOException $e) {
-        http_response_code(500);
 
-        echo json_encode([
-            'success' => false,
-            'message' => 'Database connection failed'
-        ]);
+    error_log("MySQL Connection Error: " . $e->getMessage());
 
-        exit;
-    }
+    http_response_code(500);
+
+    echo json_encode([
+        'success' => false,
+        'message' => 'Database connection failed'
+    ]);
+
+    exit;
+}
 }
