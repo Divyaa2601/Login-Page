@@ -1,3 +1,4 @@
+
 <?php
 
 $localConfig = __DIR__ . '/config.local.php';
