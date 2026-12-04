@@ -150,14 +150,15 @@ try {
     ]);
 
 
-} catch (Exception $e) {
+} catch (Throwable $e) {
+
+    error_log("Login Error: " . $e->getMessage());
+
+    http_response_code(500);
 
     echo json_encode([
-
         'success' => false,
-
-        'message' => 'Login failed'
-
+        'message' => 'Login failed. Please check server configuration.'
     ]);
 
 }

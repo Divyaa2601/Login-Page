@@ -43,6 +43,10 @@ if (!defined('REDIS_PORT')) {
     define('REDIS_PORT', (int)(getenv('REDIS_PORT') ?: 6379));
 }
 
+if (!defined('REDIS_URL')) {
+    define('REDIS_URL', getenv('REDIS_URL') ?: '');
+}
+
 if (!defined('TOKEN_EXPIRY')) {
     define('TOKEN_EXPIRY', 3600);
 }
